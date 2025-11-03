@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GloboNexo AI Chat</string>
+    <string name="home">Home</string>
+    <string name="chats">Chats</string>
+    <string name="folders">Folders</string>
+    <string name="account">Account</string>
+    <string name="premium_plan">Premium Plan</string>
+    <string name="premium_description">Harness the full power of AI with a Premium Plan</string>
+    <string name="upgrade_now">⚡️ Upgrade now</string>
+    <string name="generate_ideas">Generate ideas\nand write articles</string>
+    <string name="generate_pictures">Generate\npictures &amp; art</string>
+    <string name="history">History</string>
+    <string name="type_message">Type your message...</string>
+    <string name="speaking_to_ai">Speaking to AI Bot</string>
+    <string name="chat_with_ai">Chat with AI Bot</string>
+</resources>
